@@ -1,0 +1,401 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Alegreya Sans", "sans-serif";
+    font-weight: 400;
+}
+
+h1, h2, h3, h4 {
+    font-family: "Alegreya", "serif";
+}
+
+.clear {
+    clear: both;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    position: relative;
+}
+
+.page_1 {
+    background-image: url("images/drew-coffman-1872.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
+
+/* navbar */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 99999999999999999999;
+}
+
+.navbar .logo {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.logo img {
+    width: 200px;
+}
+
+.menu ul {
+    list-style-type: none;
+}
+
+.menu ul li {
+    display: inline;
+    padding: 20px 25px;
+}
+
+.menu ul li a {
+    text-decoration: none;
+    color: #e0dcd2;
+    font-size: 18px;
+}
+
+.navbar .menu {
+    display: inline-block;
+    vertical-align: middle;
+    padding-left: 400px;
+}
+
+/*  part of Welcome to Family Bakery  */
+.hero_contant {
+    text-align: center;
+    margin: auto;
+    padding-top: 170px;
+    color: #fff;
+    background-color: rgba(0, 0, 0, 0.2);
+    height: 100%;
+}
+
+.welcome .hero_p1 {
+    font-size: 22px;
+    margin-bottom: 30px;
+}
+
+.welcome h1 {
+    font-size: 76px;
+    padding-bottom: 30px;
+}
+
+.welcome .hero_p2 {
+    font-size: 24px;
+    padding-bottom: 40px;
+    line-height: 50px;
+}
+
+.btn button {
+    border-radius: 5px;
+    padding: 15px 20px;
+    font-size: 16px;
+    color: white;
+    margin: 5px;
+}
+
+.btn_1 {
+    background-color: #c19a6b;
+    border: 2px solid #c19a6b;
+}
+
+.btn_2 {
+    background: transparent;
+    border: 2px solid white;
+}
+
+/* Part of who we are */
+.who_we_are_contant .container {
+    margin-top: 90px;
+    margin-bottom: 90px;
+    color: #686868;
+}
+
+.left_side1 {
+    width: 49%;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.left_side1 img {
+    width: 90%;
+}
+
+.right_side1 {
+    width: 49%;
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 20px;
+}
+
+.right_side1 h2 {
+    color: #000;
+    font-size: 32px;
+    margin-top: 50px;
+}
+
+.right_side1 .right_side1_p1 {
+    color: #686868;
+    margin-top: 40px;
+}
+
+.list_who_we_are {
+    color: #686868;
+    margin-top: 40px;
+}
+
+.list_who_we_are ul {
+    display: block;
+}
+
+.list_who_we_are ul li {
+    list-style-type: none;
+    color: #686868;
+    font-size: 17px;
+    padding: 15px 0 15px 10px;
+}
+
+.list_who_we_are ul li i {
+    display: inline-block;
+    text-align: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    line-height: 36px;
+    font-size: 18px;
+    margin-right: 10px;
+    border: 1px solid rgba(0, 0, 0, 0.3);
+}
+
+/* part of our_Location  */
+.our_Location_contant {
+    background-color: #f8f8f8;
+}
+
+.our_Location_contant {
+    padding: 80px 0;
+}
+
+.our_Location_contant .left_side2 {
+    width: 49%;
+    display: inline-block;
+    vertical-align: middle;
+    padding-right: 60px;
+}
+
+.left_side2 h2 {
+    font-size: 32px;
+    color: #303030;
+    margin-bottom: 30px;
+}
+
+.left_side2 p {
+    color: #686868;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.right_side2 {
+    width: 49%;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.right_side2 img {
+    width: 100%;
+}
+
+/* part of our_Baking */
+.our_Baking1 {
+    text-align: center;
+    margin-top: 60px;
+    margin-bottom: 80px;
+}
+
+.our_Baking1 h3 {
+    font-size: 30px;
+    color: #303030;
+    margin-bottom: 25px;
+}
+
+.our_Baking1 p {
+    color: #888;
+    font-size: 17px;
+}
+
+.our_Baking_colum {
+    float: left;
+    width: 33%;
+    text-align: center;
+}
+
+.our_Baking_colum img {
+    width: 90%;
+}
+
+.our_Baking_colum h3 {
+    font-size: 22px;
+    color: #303030;
+    margin: 20px 0;
+}
+
+.our_Baking_colum p {
+    font-size: 17px;
+    line-height: 30px;
+    color: #888;
+    margin-bottom: 50px;
+}
+
+/* Contact Information */
+.contact_information {
+    background: #f8f8f8;
+}
+
+.contact_information {
+    padding: 80px 0;
+}
+
+.contact_information .left_side3 {
+    width: 49%;
+    float: left;
+    padding-top: 20px;
+}
+
+.left_side3 h2 {
+    font-size: 32px;
+    color: #303030;
+    margin-bottom: 20px;
+}
+
+.left_side3 p {
+    color: #686868;
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+.left_side3 ul {
+    display: block;
+}
+
+.left_side3 ul li {
+    list-style-type: none;
+    color: #686868;
+    font-size: 17px;
+    padding: 15px 0 5px 15px;
+}
+
+.left_side3 ul li i {
+    display: inline-block;
+    text-align: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    line-height: 35px;
+    margin-right: 10px;
+    background-color: #947a5a;
+}
+
+.right_side3 {
+    width: 49%;
+    float: right;
+}
+
+/* more_information */
+.more_info {
+    background-color: #403d38;
+}
+
+.more_info .container {
+    padding: 30px 0px;
+    line-height: 30px;
+}
+
+.about_us, .special, .open_hour, .contact_details {
+    width: 25%;
+    float: left;
+    padding: 15px 15px;
+}
+
+.more_info .container h4 {
+    font-size: 18px;
+    color: #fff;
+    margin-bottom: 25px;
+}
+
+.about_us p {
+    color: #969696;
+    margin-bottom: 30px;
+    line-height: 30px;
+}
+
+.more_info .container ul {
+    display: block;
+}
+
+.more_info .container ul li {
+    list-style: none;
+    color: #969696;
+    padding: 5px 0 5px 5px;
+}
+
+.more_info .container ul li i {
+    display: inline-block;
+    text-align: center;
+    margin-right: 10px;
+}
+
+.contact_details .contact_contant {
+    background: url(images/contact-details-map.png) no-repeat center center;
+}
+
+.more_info .container hr {
+    border: 1px solid #4a4646;
+}
+
+/* footer */
+footer {
+    background-color: #353330;
+    text-align: center;
+}
+
+footer .container img {
+    margin: 30px 0 20px;
+}
+
+footer .container p {
+    font-size: 15px;
+    color: #777;
+    margin-bottom: 30px;
+}
+
+footer .container ul {
+    list-style-type: none;
+    padding-bottom: 50px;
+}
+
+footer .container ul li {
+    display: inline;
+}
+
+footer .container ul li a {
+    text-decoration: none;
+    color: #8c8a86;
+}
+
+footer .container ul li a i {
+    display: inline-block;
+    text-align: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    line-height: 36px;
+    font-size: 18px;
+    margin-right: 10px;
+    background-color: #464343;
+}
